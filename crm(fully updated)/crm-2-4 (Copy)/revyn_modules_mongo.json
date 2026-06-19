@@ -1,0 +1,380 @@
+[
+  {
+    "_id": { "$oid": "6b2a3c4d5e6f7a8b9c0d1e2f" },
+    "moduleName": "Contacts",
+    "appName": "revyn",
+    "isDefault": false,
+    "description": "Unified contact hub: manage individual contacts, linked accounts, and company records.",
+    "subModules": [
+      {
+        "subModName": "Contacts List",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/contacts", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/contacts", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/contacts/{contact_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/contacts/{contact_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/contacts/{contact_id}", "action": "DELETE" },
+          { "operation_id": "/api/revyn/{org_id}/contacts/import", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/contacts/export", "action": "READ" }
+        ]
+      },
+      {
+        "subModName": "Accounts",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/accounts", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/accounts", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/accounts/{account_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/accounts/{account_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/accounts/{account_id}", "action": "DELETE" }
+        ]
+      },
+      {
+        "subModName": "Companies",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/companies", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/companies", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/companies/{company_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/companies/{company_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/companies/{company_id}", "action": "DELETE" }
+        ]
+      }
+    ]
+  },
+
+  {
+    "_id": { "$oid": "6b2a3c4d5e6f7a8b9c0d1e30" },
+    "moduleName": "Pipeline",
+    "appName": "revyn",
+    "isDefault": false,
+    "description": "Sales pipeline management: track leads, active deals, and opportunities through each stage.",
+    "subModules": [
+      {
+        "subModName": "Leads",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/pipeline/leads", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/leads", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/leads/{lead_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/leads/{lead_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/leads/{lead_id}", "action": "DELETE" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/leads/{lead_id}/stage", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/leads/import", "action": "WRITE" }
+        ]
+      },
+      {
+        "subModName": "Deals",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/pipeline/deals", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/deals", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/deals/{deal_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/deals/{deal_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/deals/{deal_id}", "action": "DELETE" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/deals/{deal_id}/close", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/deals/{deal_id}/won", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/deals/{deal_id}/lost", "action": "WRITE" }
+        ]
+      },
+      {
+        "subModName": "Opportunities",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/pipeline/opportunities", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/opportunities", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/opportunities/{opp_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/opportunities/{opp_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/pipeline/opportunities/{opp_id}", "action": "DELETE" }
+        ]
+      }
+    ]
+  },
+
+  {
+    "_id": { "$oid": "6b2a3c4d5e6f7a8b9c0d1e31" },
+    "moduleName": "Tasks",
+    "appName": "revyn",
+    "isDefault": false,
+    "description": "Activity tracking: create and manage tasks, follow-up schedules, and time-based reminders.",
+    "subModules": [
+      {
+        "subModName": "Tasks",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/tasks", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/tasks", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/tasks/{task_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/tasks/{task_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/tasks/{task_id}", "action": "DELETE" },
+          { "operation_id": "/api/revyn/{org_id}/tasks/{task_id}/complete", "action": "WRITE" }
+        ]
+      },
+      {
+        "subModName": "Follow-ups",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/tasks/followups", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/tasks/followups", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/tasks/followups/{followup_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/tasks/followups/{followup_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/tasks/followups/{followup_id}", "action": "DELETE" }
+        ]
+      },
+      {
+        "subModName": "Reminders",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/tasks/reminders", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/tasks/reminders", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/tasks/reminders/{reminder_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/tasks/reminders/{reminder_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/tasks/reminders/{reminder_id}", "action": "DELETE" }
+        ]
+      }
+    ]
+  },
+
+  {
+    "_id": { "$oid": "6b2a3c4d5e6f7a8b9c0d1e32" },
+    "moduleName": "Automation",
+    "appName": "revyn",
+    "isDefault": false,
+    "description": "Sales automation engine: configure workflows, outreach sequences, and reusable email templates.",
+    "subModules": [
+      {
+        "subModName": "Workflows",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/automation/workflows", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/automation/workflows", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/automation/workflows/{workflow_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/automation/workflows/{workflow_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/automation/workflows/{workflow_id}", "action": "DELETE" },
+          { "operation_id": "/api/revyn/{org_id}/automation/workflows/{workflow_id}/enable", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/automation/workflows/{workflow_id}/disable", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/automation/workflows/{workflow_id}/run", "action": "WRITE" }
+        ]
+      },
+      {
+        "subModName": "Sequences",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/automation/sequences", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/automation/sequences", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/automation/sequences/{sequence_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/automation/sequences/{sequence_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/automation/sequences/{sequence_id}", "action": "DELETE" },
+          { "operation_id": "/api/revyn/{org_id}/automation/sequences/{sequence_id}/enroll", "action": "WRITE" }
+        ]
+      },
+      {
+        "subModName": "Email Templates",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/automation/email-templates", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/automation/email-templates", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/automation/email-templates/{template_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/automation/email-templates/{template_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/automation/email-templates/{template_id}", "action": "DELETE" }
+        ]
+      }
+    ]
+  },
+
+  {
+    "_id": { "$oid": "6b2a3c4d5e6f7a8b9c0d1e33" },
+    "moduleName": "Analytics",
+    "appName": "revyn",
+    "isDefault": false,
+    "description": "Revenue intelligence: custom reports, visual dashboards, and real-time pipeline statistics.",
+    "subModules": [
+      {
+        "subModName": "Reports",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/analytics/reports", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/analytics/reports", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/analytics/reports/{report_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/analytics/reports/{report_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/analytics/reports/{report_id}", "action": "DELETE" },
+          { "operation_id": "/api/revyn/{org_id}/analytics/reports/{report_id}/export", "action": "READ" }
+        ]
+      },
+      {
+        "subModName": "Dashboards",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/analytics/dashboards", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/analytics/dashboards", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/analytics/dashboards/{dashboard_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/analytics/dashboards/{dashboard_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/analytics/dashboards/{dashboard_id}", "action": "DELETE" }
+        ]
+      },
+      {
+        "subModName": "Pipeline Stats",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/analytics/pipeline", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/analytics/pipeline/summary", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/analytics/pipeline/conversion", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/analytics/pipeline/forecast", "action": "READ" }
+        ]
+      }
+    ]
+  },
+
+  {
+    "_id": { "$oid": "6b2a3c4d5e6f7a8b9c0d1e34" },
+    "moduleName": "Marketing",
+    "appName": "revyn",
+    "isDefault": false,
+    "description": "Marketing suite: campaign management, ICP scoring engine, content hub, and editorial calendar.",
+    "subModules": [
+      {
+        "subModName": "Campaigns",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/marketing/campaigns", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/campaigns", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/campaigns/{campaign_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/campaigns/{campaign_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/campaigns/{campaign_id}", "action": "DELETE" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/campaigns/{campaign_id}/launch", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/campaigns/{campaign_id}/pause", "action": "WRITE" }
+        ]
+      },
+      {
+        "subModName": "ICP Engine",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/marketing/icp", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/icp/score", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/icp/config", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/icp/config", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/icp/batch-score", "action": "WRITE" }
+        ]
+      },
+      {
+        "subModName": "Content Hub",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/marketing/content", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/content", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/content/{content_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/content/{content_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/content/{content_id}", "action": "DELETE" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/content/folders", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/content/folders", "action": "WRITE" }
+        ]
+      },
+      {
+        "subModName": "Calendar",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/marketing/calendar", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/calendar", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/calendar/{event_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/calendar/{event_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/marketing/calendar/{event_id}", "action": "DELETE" }
+        ]
+      }
+    ]
+  },
+
+  {
+    "_id": { "$oid": "6b2a3c4d5e6f7a8b9c0d1e35" },
+    "moduleName": "Approvals",
+    "appName": "revyn",
+    "isDefault": false,
+    "description": "Human-in-the-loop approval management: review, approve, or reject AI-triggered workflow tasks.",
+    "subModules": [
+      {
+        "subModName": "Approval Workflows",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/approvals/workflows", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/approvals/workflows", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/approvals/workflows/{approval_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/approvals/workflows/{approval_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/approvals/workflows/{approval_id}/approve", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/approvals/workflows/{approval_id}/reject", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/approvals/workflows/{approval_id}/delegate", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/approvals/pending", "action": "READ" }
+        ]
+      }
+    ]
+  },
+
+  {
+    "_id": { "$oid": "6b2a3c4d5e6f7a8b9c0d1e36" },
+    "moduleName": "Settings",
+    "appName": "revyn",
+    "isDefault": false,
+    "description": "Application configuration: general preferences, third-party integrations, and notification rules.",
+    "subModules": [
+      {
+        "subModName": "General",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/settings/general", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/settings/general", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/settings/branding", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/settings/branding", "action": "PUT" }
+        ]
+      },
+      {
+        "subModName": "Integrations",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/settings/integrations", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/settings/integrations", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/settings/integrations/{integration_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/settings/integrations/{integration_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/settings/integrations/{integration_id}", "action": "DELETE" },
+          { "operation_id": "/api/revyn/{org_id}/settings/integrations/{integration_id}/connect", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/settings/integrations/{integration_id}/disconnect", "action": "WRITE" }
+        ]
+      },
+      {
+        "subModName": "Notifications",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/settings/notifications", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/settings/notifications", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/settings/notifications/channels", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/settings/notifications/channels", "action": "PUT" }
+        ]
+      }
+    ]
+  },
+
+  {
+    "_id": { "$oid": "6b2a3c4d5e6f7a8b9c0d1e37" },
+    "moduleName": "Access Control",
+    "appName": "revyn",
+    "isDefault": false,
+    "description": "RBAC administration: manage users, define roles, assign permissions, and configure tenant settings.",
+    "subModules": [
+      {
+        "subModName": "Users",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/rbac/users", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/users", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/users/{user_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/users/{user_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/users/{user_id}", "action": "DELETE" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/users/{user_id}/deactivate", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/users/{user_id}/reactivate", "action": "WRITE" }
+        ]
+      },
+      {
+        "subModName": "Roles",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/rbac/roles", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/roles", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/roles/{role_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/roles/{role_id}", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/roles/{role_id}", "action": "DELETE" }
+        ]
+      },
+      {
+        "subModName": "Permissions",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/rbac/permissions", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/permissions", "action": "WRITE" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/permissions/{permission_id}", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/permissions/{permission_id}", "action": "PUT" }
+        ]
+      },
+      {
+        "subModName": "Tenant",
+        "operation_permissions": [
+          { "operation_id": "/api/revyn/{org_id}/rbac/tenant", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/tenant", "action": "PUT" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/tenant/plan", "action": "READ" },
+          { "operation_id": "/api/revyn/{org_id}/rbac/tenant/plan", "action": "PUT" }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://localhost:5173/)",
+      "Bash(curl -s http://localhost:8001/docs -o /dev/null -w \"Backend: %{http_code}\\\\n\")",
+      "Bash(nohup npm run dev)",
+      "Bash(echo \"Frontend PID: $!\")"
+    ]
+  }
+}
